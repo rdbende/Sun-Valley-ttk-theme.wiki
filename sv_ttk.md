@@ -1,5 +1,3 @@
-# `sv_ttk`
-
 The `sv_ttk` package allows you to easily apply the Sun Valley theme to your Tkinter/ttk app.
 
 You can install it with `pip`
