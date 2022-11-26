@@ -8,7 +8,7 @@ pip install sv-ttk
 ## Setting a theme
 There are a two ways to set a theme.
 
-You can use the `use_dark_theme` and `use_light_theme` to set theme dark or light theme.
+You can use the `use_dark_theme` and `use_light_theme` to set dark or light theme.
 ```py
 import tkinter
 from tkinter import ttk
